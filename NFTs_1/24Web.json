@@ -1,0 +1,25 @@
+{
+  "format": "CHIP-0007",
+  "sensitive_content": false,
+  "name": "FAPFAP #24",
+  "description": "This heroine wants to be only yours in .mp4",
+  "series_number": 24,
+  "collection": {
+    "id": "18e0114a-3aeb-4b11-96bb-6f35a865f832",
+    "name": "FAPFAP",
+    "attributes": [
+      {
+        "type": "description",
+        "value": "The collection is designed to meet all your needs in .mp4"
+      },
+      {
+        "type": "icon",
+        "value": "https://raw.githubusercontent.com/drstt1/ff/refs/heads/main/logo.png"
+      },
+      {
+        "type": "banner",
+        "value": "https://raw.githubusercontent.com/drstt1/ff/refs/heads/main/baner.png"
+      }
+    ]
+  }
+}
